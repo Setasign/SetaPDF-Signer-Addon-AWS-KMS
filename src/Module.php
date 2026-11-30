@@ -90,7 +90,7 @@ class Module implements
         ];
         // update CMS SignatureAlgorithmIdentifier according to Probabilistic Signature Scheme (RSASSA-PSS)
         if (\in_array($signatureAlgorithm, $algorithmsWithPssPadding, true)) {
-            // the algorihms are linked to https://tools.ietf.org/html/rfc7518#section-3.5 which says:
+            // the algorithms are linked to https://tools.ietf.org/html/rfc7518#section-3.5 which says:
             // "The size of the salt value is the same size as the hash function output."
             $saltLength = 256 / 8;
             if ($signatureAlgorithm === 'RSASSA_PSS_SHA_384') {
