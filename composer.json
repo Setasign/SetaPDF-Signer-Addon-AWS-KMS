@@ -11,7 +11,7 @@
         }
     ],
     "require": {
-        "php": ">=8.1 <=8.5.99999",
+        "php": ">=8.1 <8.7",
         "setasign/setapdf-signer": "^2.47",
         "aws/aws-sdk-php": "^3.368"
     },
